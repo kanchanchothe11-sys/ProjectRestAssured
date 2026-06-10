@@ -1,0 +1,6 @@
+package auth;
+
+public enum AuthType {
+	NO_AUTH, BASIC_AUTH, DIGEST_AUTH ,HEADER_KEY_VALUE, BEARER_TOKEN, OAUTH2_TOKEN
+
+}

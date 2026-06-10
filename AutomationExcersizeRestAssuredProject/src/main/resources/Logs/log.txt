@@ -1,0 +1,34 @@
+Request method:	GET
+Request URI:	https://automationexercise.com/api/getUserDetailByEmail?email=user1780925123196%40gmail.com&email=user1780925123196%40gmail.com
+Proxy:			<none>
+Request params:	<none>
+Query params:	email=[user1780925123196@gmail.com, user1780925123196@gmail.com]
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Mon, 08 Jun 2026 13:25:25 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+vary: Accept,Cookie,Accept-Encoding
+referrer-policy: same-origin
+x-frame-options: DENY
+x-content-type-options: nosniff
+allow: GET, POST, PUT, DELETE, OPTIONS
+x-powered-by: Phusion Passenger(R) 6.1.2
+status: 200 OK
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2FbypCtPSWxHBOcuxUZblLLnHn%2F2qYX2k9Mdn9AlDnpqNIOcVMP6srjzYFFY2osjz0HxkjTTfbLMl%2BlBUAffBvlKVb7bRRQs84kH8TAyJftbsxo5LzS%2FTM8XgCA%2BLolYBvaABt7ZBtZqO"}]}
+Server: cloudflare
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+CF-RAY: a08838f40977f910-SIN
+alt-svc: h3=":443"; ma=86400
+
+<html>
+  <body>{"responseCode": 200, "user": {"id": 1898400, "name": "heena", "email": "user1780925123196@gmail.com", "title": "", "birth_day": "11.0", "birth_month": "1.0", "birth_year": "1998.0", "first_name": "Rohini", "last_name": "Pawar", "company": "abc.com", "address1": "Pune", "address2": "Pune", "country": "India", "state": "Maharastra", "city": "Pune", "zipcode": "43211.0"}}</body>
+</html>
